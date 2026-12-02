@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-11-26",
+  "updated": "2026-12-02",
   "ranges": [
     {
       "key": "short_term",
@@ -13,11 +13,6 @@
           "image": "https://i.scdn.co/image/ab676161000051746f65b0a3af9b1de3b17f7ffb"
         },
         {
-          "name": "CAKE",
-          "url": "https://open.spotify.com/artist/6A43Djmhbe9100UwnI7epV",
-          "image": "https://i.scdn.co/image/ab67616100005174b8bf71301acec36f0256c0f8"
-        },
-        {
           "name": "Tyler, The Creator",
           "url": "https://open.spotify.com/artist/4V8LLVI7PbaPR0K2TGSxFF",
           "image": "https://i.scdn.co/image/ab67616100005174df2728294ff77dd11eeb18fb"
@@ -26,11 +21,6 @@
           "name": "Kendrick Lamar",
           "url": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg",
           "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918"
-        },
-        {
-          "name": "Parliament",
-          "url": "https://open.spotify.com/artist/5SMVzTJyKFJ7TUb46DglcH",
-          "image": "https://i.scdn.co/image/ab676161000051746d32e1e62d928ac057284b4c"
         },
         {
           "name": "Clifford Brown",
@@ -56,6 +46,16 @@
           "name": "Count Basie",
           "url": "https://open.spotify.com/artist/2jFZlvIea42ZvcCw4OeEdA",
           "image": "https://i.scdn.co/image/cb1e9ef704a78904fce4a4b0c5e7f59d159d9015"
+        },
+        {
+          "name": "McCoy Tyner Trio",
+          "url": "https://open.spotify.com/artist/1EpLpC0tbCla8knfhET78p",
+          "image": "https://i.scdn.co/image/ab67616d00001e02121073a0536b019b9d6bc458"
+        },
+        {
+          "name": "CAKE",
+          "url": "https://open.spotify.com/artist/6A43Djmhbe9100UwnI7epV",
+          "image": "https://i.scdn.co/image/ab67616100005174b8bf71301acec36f0256c0f8"
         }
       ]
     },
@@ -75,11 +75,6 @@
           "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918"
         },
         {
-          "name": "Stevie Wonder",
-          "url": "https://open.spotify.com/artist/7guDJrEfX3qb6FEbdPA5qi",
-          "image": "https://i.scdn.co/image/37c7875911b1d8195b05d40061a86bd01908a0d9"
-        },
-        {
           "name": "The 8-Bit Big Band",
           "url": "https://open.spotify.com/artist/5d1sgs6DwqUcHqQsvwStt2",
           "image": "https://i.scdn.co/image/ab676161000051746f65b0a3af9b1de3b17f7ffb"
@@ -93,6 +88,11 @@
           "name": "Nine Inch Nails",
           "url": "https://open.spotify.com/artist/0X380XXQSNBYuleKzav5UO",
           "image": "https://i.scdn.co/image/ab67616100005174752fca27c5b839ea47d5100d"
+        },
+        {
+          "name": "Stevie Wonder",
+          "url": "https://open.spotify.com/artist/7guDJrEfX3qb6FEbdPA5qi",
+          "image": "https://i.scdn.co/image/37c7875911b1d8195b05d40061a86bd01908a0d9"
         },
         {
           "name": "Parliament",
