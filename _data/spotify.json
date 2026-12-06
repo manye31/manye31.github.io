@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-03",
+  "updated": "2026-12-06",
   "ranges": [
     {
       "key": "short_term",
@@ -21,6 +21,16 @@
           "name": "Kendrick Lamar",
           "url": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg",
           "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918"
+        },
+        {
+          "name": "Andrew Skeoch",
+          "url": "https://open.spotify.com/artist/0z7sNZ5wiaZFR6EEFZS0yd",
+          "image": "https://i.scdn.co/image/ab67616d00001e02c13cc310ae4e00b7c9879400"
+        },
+        {
+          "name": "Wild Eden Nature Sounds",
+          "url": "https://open.spotify.com/artist/5n3nq0pj5SSifWekVcfPzq",
+          "image": "https://i.scdn.co/image/ab67616d00001e02123a4b57d3d973018b05ca83"
         }
       ]
     },
