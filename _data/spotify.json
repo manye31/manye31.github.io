@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "ranges": [
     {
       "key": "short_term",
@@ -28,9 +28,34 @@
           "image": "https://i.scdn.co/image/ab67616d00001e02c13cc310ae4e00b7c9879400"
         },
         {
+          "name": "Bing Crosby",
+          "url": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S",
+          "image": "https://i.scdn.co/image/ab67616100005174efe8005b7fcc4327cd1e382d"
+        },
+        {
           "name": "Wild Eden Nature Sounds",
           "url": "https://open.spotify.com/artist/5n3nq0pj5SSifWekVcfPzq",
           "image": "https://i.scdn.co/image/ab67616d00001e02123a4b57d3d973018b05ca83"
+        },
+        {
+          "name": "Johnny Mathis",
+          "url": "https://open.spotify.com/artist/21LGsW7bziR4Ledx7WZ1Wf",
+          "image": "https://i.scdn.co/image/ab67616100005174c388621eabac860a2db9af71"
+        },
+        {
+          "name": "The Jackson 5",
+          "url": "https://open.spotify.com/artist/2iE18Oxc8YSumAU232n4rW",
+          "image": "https://i.scdn.co/image/ab67616100005174b1c1521f729404e6593fdac5"
+        },
+        {
+          "name": "Perry Como",
+          "url": "https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu",
+          "image": "https://i.scdn.co/image/31a7808b0d354a5254762827ebfd2b33ac0ab12d"
+        },
+        {
+          "name": "Darlene Love",
+          "url": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu",
+          "image": "https://i.scdn.co/image/deadec5dc3301a503b6987b197af912c960dd7b4"
         }
       ]
     },
@@ -45,19 +70,14 @@
           "image": "https://i.scdn.co/image/ab67616100005174df2728294ff77dd11eeb18fb"
         },
         {
-          "name": "The 8-Bit Big Band",
-          "url": "https://open.spotify.com/artist/5d1sgs6DwqUcHqQsvwStt2",
-          "image": "https://i.scdn.co/image/ab676161000051746f65b0a3af9b1de3b17f7ffb"
-        },
-        {
           "name": "Kendrick Lamar",
           "url": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg",
           "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918"
         },
         {
-          "name": "Stevie Wonder",
-          "url": "https://open.spotify.com/artist/7guDJrEfX3qb6FEbdPA5qi",
-          "image": "https://i.scdn.co/image/37c7875911b1d8195b05d40061a86bd01908a0d9"
+          "name": "The 8-Bit Big Band",
+          "url": "https://open.spotify.com/artist/5d1sgs6DwqUcHqQsvwStt2",
+          "image": "https://i.scdn.co/image/ab676161000051746f65b0a3af9b1de3b17f7ffb"
         },
         {
           "name": "Earth, Wind & Fire",
@@ -68,6 +88,11 @@
           "name": "Nine Inch Nails",
           "url": "https://open.spotify.com/artist/0X380XXQSNBYuleKzav5UO",
           "image": "https://i.scdn.co/image/ab67616100005174752fca27c5b839ea47d5100d"
+        },
+        {
+          "name": "Stevie Wonder",
+          "url": "https://open.spotify.com/artist/7guDJrEfX3qb6FEbdPA5qi",
+          "image": "https://i.scdn.co/image/37c7875911b1d8195b05d40061a86bd01908a0d9"
         },
         {
           "name": "Parliament",
