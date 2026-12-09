@@ -1,8 +1,9 @@
 name: Update hobby data
 
-# Once a day: refreshes my Spotify top artists (_data/spotify.json) and Letterboxd diary (_data/letterboxd.json),
-# then redeploys the site if either changed.
+# Once a day: refreshes my Spotify top artists (_data/spotify.json), Letterboxd diary (_data/letterboxd.json) and
+# Discogs collection (_data/discogs.json), then redeploys the site if any changed.
 # Spotify needs repository secrets SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET, SPOTIFY_REFRESH_TOKEN (see bin/spotify_auth.py).
+# Discogs needs repository secret DISCOGS_TOKEN (a personal access token from discogs.com/settings/developers).
 
 on:
   schedule:
@@ -20,7 +21,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # Each source is independent: if one fails, the other still updates
+      # Each source is independent: if one fails, the others still update
       - name: Fetch Spotify top artists
         continue-on-error: true
         env:
@@ -33,15 +34,21 @@ jobs:
         continue-on-error: true
         run: python3 bin/letterboxd_fetch.py
 
+      - name: Fetch Discogs collection
+        continue-on-error: true
+        env:
+          DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
+        run: python3 bin/discogs_fetch.py
+
       - name: Commit if anything changed
         id: commit
         run: |
-          if git diff --quiet -- _data/spotify.json _data/letterboxd.json; then
+          if git diff --quiet -- _data/spotify.json _data/letterboxd.json _data/discogs.json; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add _data/spotify.json _data/letterboxd.json
+            git add _data/spotify.json _data/letterboxd.json _data/discogs.json
             git commit -m "Update hobby data"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"

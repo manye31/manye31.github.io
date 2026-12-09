@@ -1,6 +1,7 @@
 {% comment %}
-  Mosaic of a public Discogs collection, loaded live in the visitor's browser from the Discogs API (no build step,
-  always up to date). Click a cover for details and a link to the release on Discogs.
+  Mosaic of my Discogs collection from _data/discogs.json (refreshed daily by .github/workflows/hobby-data.yml;
+  Discogs' API needs a login, so it can't be loaded from the browser). Click a cover for details and a link to
+  the release on Discogs.
   Usage: {% include discogs_mosaic.liquid username="manye31" %}
 {% endcomment %}
 <div class="discogs-mosaic" data-username="{{ include.username }}">
@@ -19,8 +20,7 @@
   </div>
 
   <div class="discogs-grid" aria-live="polite">
-    <p class="discogs-status">Loading records…</p>
-  </div>
+      </div>
 
   <dialog class="discogs-detail" aria-label="Record details">
     <button type="button" class="discogs-close" aria-label="Close">×</button>
@@ -53,73 +53,10 @@
     var genreBox = root.querySelector('.discogs-genres');
     var countEl = root.querySelector('.discogs-count');
     var dialog = root.querySelector('.discogs-detail');
-    var CACHE_KEY = 'discogs-collection-' + username;
-    var CACHE_MS = 60 * 60 * 1000; // re-fetch at most once an hour per visitor
-
-    var records = [];
+    var records = {{ site.data.discogs.records | default: '' | jsonify | replace: '</', '<\/' }} || [];
     var shown = [];
     var genre = null;
     var openIndex = -1;
-
-    // "Artist (2)" is Discogs' way of telling same-named artists apart; hide that suffix
-    function cleanName(name) {
-      return name.replace(/\s\(\d+\)$/, '');
-    }
-    function artistLine(artists) {
-      return artists
-        .map(function (a, i) {
-          var join = a.join && i < artists.length - 1 ? ' ' + a.join + ' ' : i < artists.length - 1 ? ', ' : '';
-          return cleanName(a.anv || a.name) + join;
-        })
-        .join('')
-        .replace(/\s+,/g, ',');
-    }
-    function toRecord(r) {
-      var b = r.basic_information;
-      return {
-        id: b.id,
-        title: b.title,
-        artist: artistLine(b.artists),
-        year: b.year || null,
-        cover: b.cover_image,
-        thumb: b.thumb,
-        added: r.date_added,
-        genres: b.genres || [],
-        styles: b.styles || [],
-        label: b.labels && b.labels.length ? cleanName(b.labels[0].name) : '',
-        format: (b.formats || [])
-          .map(function (f) {
-            return [f.qty > 1 ? f.qty + '×' : '', f.name, (f.descriptions || []).join(', ')].filter(Boolean).join(' ');
-          })
-          .join(' + '),
-      };
-    }
-
-    function fetchAll() {
-      try {
-        var cached = JSON.parse(sessionStorage.getItem(CACHE_KEY));
-        if (cached && Date.now() - cached.time < CACHE_MS) return Promise.resolve(cached.records);
-      } catch (e) {}
-      var all = [];
-      function page(n) {
-        var url =
-          'https://api.discogs.com/users/' + encodeURIComponent(username) + '/collection/folders/0/releases?per_page=100&sort=added&sort_order=desc&page=' + n;
-        return fetch(url)
-          .then(function (res) {
-            if (!res.ok) throw new Error('Discogs returned ' + res.status);
-            return res.json();
-          })
-          .then(function (data) {
-            all = all.concat(data.releases.map(toRecord));
-            if (n < data.pagination.pages) return page(n + 1);
-            try {
-              sessionStorage.setItem(CACHE_KEY, JSON.stringify({ time: Date.now(), records: all }));
-            } catch (e) {}
-            return all;
-          });
-      }
-      return page(1);
-    }
 
     function sortRecords(list) {
       var by = sortSelect.value;
@@ -251,17 +188,14 @@
     });
     sortSelect.addEventListener('change', render);
 
-    fetchAll()
-      .then(function (list) {
-        records = list;
-        renderGenres();
-        render();
-      })
-      .catch(function () {
-        grid.innerHTML =
-          '<p class="discogs-status">Couldn’t load the collection right now. <a href="https://www.discogs.com/user/' +
-          encodeURIComponent(username) +
-          '/collection">See it on Discogs →</a></p>';
-      });
+    if (records.length) {
+      renderGenres();
+      render();
+    } else {
+      grid.innerHTML =
+        '<p class="discogs-status">Couldn’t load the collection right now. <a href="https://www.discogs.com/user/' +
+        encodeURIComponent(username) +
+        '/collection">See it on Discogs →</a></p>';
+    }
   })();
 </script>
