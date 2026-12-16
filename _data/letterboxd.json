@@ -1,7 +1,20 @@
 {
   "username": "manye31",
-  "updated": "2026-11-29",
+  "updated": "2026-12-16",
   "films": [
+    {
+      "title": "Dune: Part Two",
+      "year": "2024",
+      "rating": 5.0,
+      "liked": true,
+      "rewatch": true,
+      "watched": "2026-12-11",
+      "spoilers": false,
+      "review": "absolut cinema. Watching the worm scenes + atredies flag scenes instantly threw me back to my time seeing it in theaters. SO hype for Dune 3",
+      "url": "https://letterboxd.com/manye31/film/dune-part-two/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-230-0-345-crop.jpg?v=cc533700f8",
+      "poster_large": "https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-600-0-900-crop.jpg?v=cc533700f8"
+    },
     {
       "title": "The Sheep Detectives",
       "year": "2026",
