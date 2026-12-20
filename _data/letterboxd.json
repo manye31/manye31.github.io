@@ -1,7 +1,20 @@
 {
   "username": "manye31",
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "films": [
+    {
+      "title": "3 Idiots",
+      "year": "2009",
+      "rating": 5.0,
+      "liked": true,
+      "rewatch": true,
+      "watched": "2026-12-19",
+      "spoilers": false,
+      "review": "so peak. Songs are incredible. Story is great. Some good surprises too. Very zany",
+      "url": "https://letterboxd.com/manye31/film/3-idiots/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/8/9/9/9/38999-3-idiots-0-230-0-345-crop.jpg?v=890bae83d8",
+      "poster_large": "https://a.ltrbxd.com/resized/film-poster/3/8/9/9/9/38999-3-idiots-0-600-0-900-crop.jpg?v=890bae83d8"
+    },
     {
       "title": "Dune: Part Two",
       "year": "2024",
@@ -118,19 +131,6 @@
       "url": "https://letterboxd.com/manye31/film/spider-man-brand-new-day/1/",
       "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/2/8/7/1/872871-spider-man-brand-new-day-0-230-0-345-crop.jpg?v=ebe6beb4fc",
       "poster_large": "https://a.ltrbxd.com/resized/film-poster/8/7/2/8/7/1/872871-spider-man-brand-new-day-0-600-0-900-crop.jpg?v=ebe6beb4fc"
-    },
-    {
-      "title": "Deadpool",
-      "year": "2016",
-      "rating": 4.0,
-      "liked": true,
-      "rewatch": false,
-      "watched": "2026-10-12",
-      "spoilers": false,
-      "review": "Bro i forgot how unhinged deadpool is",
-      "url": "https://letterboxd.com/manye31/film/deadpool/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/2/2/0/5/7/5/220575-deadpool-0-230-0-345-crop.jpg?v=2f726ea9b3",
-      "poster_large": "https://a.ltrbxd.com/resized/film-poster/2/2/0/5/7/5/220575-deadpool-0-600-0-900-crop.jpg?v=2f726ea9b3"
     }
   ]
 }
