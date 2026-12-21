@@ -1,7 +1,20 @@
 {
   "username": "manye31",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "films": [
+    {
+      "title": "Dune: Part Three",
+      "year": "2026",
+      "rating": 4.0,
+      "liked": true,
+      "rewatch": false,
+      "watched": "2026-12-20",
+      "spoilers": false,
+      "review": "Probably my least favorite of the 3. They needed more exposition imo. There was a lot of things i did not understand. By the time the movie ended i thought it was only halfway. The pacing felt that off. Definitely some cool scenes though. Just didn't feel as epic. Ngl i understand the importance of the beginning but I didn't like it.",
+      "url": "https://letterboxd.com/manye31/film/dune-part-three/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-230-0-345-crop.jpg?v=f577c5b9e7",
+      "poster_large": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7"
+    },
     {
       "title": "3 Idiots",
       "year": "2009",
@@ -118,19 +131,6 @@
       "url": "https://letterboxd.com/manye31/film/halloweentown-high/",
       "poster": "https://a.ltrbxd.com/resized/film-poster/2/9/0/9/1/29091-halloweentown-high-0-230-0-345-crop.jpg?v=34ae4baaca",
       "poster_large": "https://a.ltrbxd.com/resized/film-poster/2/9/0/9/1/29091-halloweentown-high-0-600-0-900-crop.jpg?v=34ae4baaca"
-    },
-    {
-      "title": "Spider-Man: Brand New Day",
-      "year": "2026",
-      "rating": 4.5,
-      "liked": true,
-      "rewatch": true,
-      "watched": "2026-10-17",
-      "spoilers": false,
-      "review": "Watched on Saturday October 17, 2026.",
-      "url": "https://letterboxd.com/manye31/film/spider-man-brand-new-day/1/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/2/8/7/1/872871-spider-man-brand-new-day-0-230-0-345-crop.jpg?v=ebe6beb4fc",
-      "poster_large": "https://a.ltrbxd.com/resized/film-poster/8/7/2/8/7/1/872871-spider-man-brand-new-day-0-600-0-900-crop.jpg?v=ebe6beb4fc"
     }
   ]
 }
