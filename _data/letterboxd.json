@@ -1,7 +1,20 @@
 {
   "username": "manye31",
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "films": [
+    {
+      "title": "Avengers: Doomsday",
+      "year": "2026",
+      "rating": 3.0,
+      "liked": false,
+      "rewatch": false,
+      "watched": "2026-12-21",
+      "spoilers": false,
+      "review": "Watched on Monday December 21, 2026.",
+      "url": "https://letterboxd.com/manye31/film/avengers-doomsday/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-230-0-345-crop.jpg?v=200498b411",
+      "poster_large": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411"
+    },
     {
       "title": "Dune: Part Three",
       "year": "2026",
@@ -118,19 +131,6 @@
       "url": "https://letterboxd.com/manye31/film/the-inventor-out-for-blood-in-silicon-valley/",
       "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/4/7/8/5/494785-the-inventor-out-for-blood-in-silicon-valley-0-230-0-345-crop.jpg?v=e076e16cf2",
       "poster_large": "https://a.ltrbxd.com/resized/film-poster/4/9/4/7/8/5/494785-the-inventor-out-for-blood-in-silicon-valley-0-600-0-900-crop.jpg?v=e076e16cf2"
-    },
-    {
-      "title": "Halloweentown High",
-      "year": "2004",
-      "rating": 2.5,
-      "liked": true,
-      "rewatch": false,
-      "watched": "2026-10-20",
-      "spoilers": false,
-      "review": "Watched on Tuesday October 20, 2026.",
-      "url": "https://letterboxd.com/manye31/film/halloweentown-high/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/2/9/0/9/1/29091-halloweentown-high-0-230-0-345-crop.jpg?v=34ae4baaca",
-      "poster_large": "https://a.ltrbxd.com/resized/film-poster/2/9/0/9/1/29091-halloweentown-high-0-600-0-900-crop.jpg?v=34ae4baaca"
     }
   ]
 }
