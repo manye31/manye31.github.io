@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "ranges": [
     {
       "key": "short_term",
@@ -23,9 +23,9 @@
           "image": "https://i.scdn.co/image/ab67616100005174df2728294ff77dd11eeb18fb"
         },
         {
-          "name": "Kendrick Lamar",
-          "url": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg",
-          "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918"
+          "name": "The Jackson 5",
+          "url": "https://open.spotify.com/artist/2iE18Oxc8YSumAU232n4rW",
+          "image": "https://i.scdn.co/image/ab67616100005174b1c1521f729404e6593fdac5"
         },
         {
           "name": "Andrew Skeoch",
@@ -43,14 +43,14 @@
           "image": "https://i.scdn.co/image/ab67616100005174c388621eabac860a2db9af71"
         },
         {
-          "name": "The Jackson 5",
-          "url": "https://open.spotify.com/artist/2iE18Oxc8YSumAU232n4rW",
-          "image": "https://i.scdn.co/image/ab67616100005174b1c1521f729404e6593fdac5"
-        },
-        {
           "name": "Wild Eden Nature Sounds",
           "url": "https://open.spotify.com/artist/5n3nq0pj5SSifWekVcfPzq",
           "image": "https://i.scdn.co/image/ab67616d00001e02123a4b57d3d973018b05ca83"
+        },
+        {
+          "name": "Louis Prima",
+          "url": "https://open.spotify.com/artist/52lBOxCxbJg0ttXEW9CQpW",
+          "image": "https://i.scdn.co/image/f5cb5a6563460ac7c5bfadccca8cf878193ae247"
         },
         {
           "name": "Perry Como",
@@ -70,14 +70,14 @@
           "image": "https://i.scdn.co/image/ab67616100005174df2728294ff77dd11eeb18fb"
         },
         {
-          "name": "Kendrick Lamar",
-          "url": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg",
-          "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918"
-        },
-        {
           "name": "The 8-Bit Big Band",
           "url": "https://open.spotify.com/artist/5d1sgs6DwqUcHqQsvwStt2",
           "image": "https://i.scdn.co/image/ab676161000051746f65b0a3af9b1de3b17f7ffb"
+        },
+        {
+          "name": "Kendrick Lamar",
+          "url": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg",
+          "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918"
         },
         {
           "name": "Jamiroquai",
