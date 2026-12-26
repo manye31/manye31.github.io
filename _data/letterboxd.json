@@ -1,7 +1,33 @@
 {
   "username": "manye31",
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "films": [
+    {
+      "title": "Wake Up Dead Man",
+      "year": "2025",
+      "rating": 4.0,
+      "liked": true,
+      "rewatch": false,
+      "watched": "2026-12-25",
+      "spoilers": false,
+      "review": "Didn't review when i watched it in theatres. Solid movie. Has the usual knives out plot twists. I liked the commentary on religion and politics. While there's plenty of bad shit religious people do, there's plenty of good that guides others too. Josh O'Connor did great.",
+      "url": "https://letterboxd.com/manye31/film/wake-up-dead-man/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/2/9/1/1/3/729113-wake-up-dead-man-0-230-0-345-crop.jpg?v=85f3366617",
+      "poster_large": "https://a.ltrbxd.com/resized/film-poster/7/2/9/1/1/3/729113-wake-up-dead-man-0-600-0-900-crop.jpg?v=85f3366617"
+    },
+    {
+      "title": "Death on the Nile",
+      "year": "2022",
+      "rating": 3.0,
+      "liked": true,
+      "rewatch": false,
+      "watched": "2026-12-24",
+      "spoilers": false,
+      "review": "Shit CGI + Gal Gadot trash acting + compelling story = 3\n\n(Russell Brand and Kenneth carried that 3 tho)",
+      "url": "https://letterboxd.com/manye31/film/death-on-the-nile-2022/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/3/4/9/1/3/434913-death-on-the-nile-0-230-0-345-crop.jpg?v=b202451f0b",
+      "poster_large": "https://a.ltrbxd.com/resized/film-poster/4/3/4/9/1/3/434913-death-on-the-nile-0-600-0-900-crop.jpg?v=b202451f0b"
+    },
     {
       "title": "Avengers: Doomsday",
       "year": "2026",
@@ -105,32 +131,6 @@
       "url": "https://letterboxd.com/manye31/film/return-to-halloweentown/",
       "poster": "https://a.ltrbxd.com/resized/film-poster/2/9/2/7/2/29272-return-to-halloweentown-0-230-0-345-crop.jpg?v=b51ea57a33",
       "poster_large": "https://a.ltrbxd.com/resized/film-poster/2/9/2/7/2/29272-return-to-halloweentown-0-600-0-900-crop.jpg?v=b51ea57a33"
-    },
-    {
-      "title": "You Can See Everything",
-      "year": "2026",
-      "rating": 5.0,
-      "liked": true,
-      "rewatch": false,
-      "watched": "2026-10-24",
-      "spoilers": false,
-      "review": "You can see everything. More like Did I see anything? The whole documentary makes me question reality for EVERY single one of these people bro. Crazy endi--actually crazy last 2 hours.\n\nAlso,Nathan: Asks a simple questionElizabeth: ... Well I haven't really ... Hmm I'm not sure ... Yeah I don't know\n\nlike bitch wtf is going on inside your head??? Both of you. It's actually mental",
-      "url": "https://letterboxd.com/manye31/film/you-can-see-everything/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-230-0-345-crop.jpg?v=84f6724d74",
-      "poster_large": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74"
-    },
-    {
-      "title": "The Inventor: Out for Blood in Silicon Valley",
-      "year": "2019",
-      "rating": 3.5,
-      "liked": true,
-      "rewatch": false,
-      "watched": "2026-10-22",
-      "spoilers": false,
-      "review": "I enjoyed it. Nothing crazy. But informative",
-      "url": "https://letterboxd.com/manye31/film/the-inventor-out-for-blood-in-silicon-valley/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/4/7/8/5/494785-the-inventor-out-for-blood-in-silicon-valley-0-230-0-345-crop.jpg?v=e076e16cf2",
-      "poster_large": "https://a.ltrbxd.com/resized/film-poster/4/9/4/7/8/5/494785-the-inventor-out-for-blood-in-silicon-valley-0-600-0-900-crop.jpg?v=e076e16cf2"
     }
   ]
 }
